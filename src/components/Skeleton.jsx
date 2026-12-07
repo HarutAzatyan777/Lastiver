@@ -4,7 +4,7 @@ import styles from "./Skeleton.module.css";
 export default function Skeleton() {
   // Սահմանում ենք քանի կատեգորիա և ապրանք ենք ուզում ցուցադրել բեռնման ժամանակ
   const sections = [1, 2];
-  const items = [1, 2, 3];
+  const items = [1, 2, 3, 4];
 
   return (
     <div className={styles.skeletonContainer}>
@@ -15,15 +15,17 @@ export default function Skeleton() {
             {items.map((item) => (
               <div key={item} className={styles.item}>
                 <div className={`${styles.itemImage} ${styles.shimmer}`}></div>
-                <div className={styles.itemText}>
-                  <div
-                    className={`${styles.itemTitle} ${styles.shimmer}`}
-                  ></div>
-                  <div
-                    className={`${styles.itemSubtitle} ${styles.shimmer}`}
-                  ></div>
+                <div className={styles.itemBody}>
+                  <div className={styles.itemText}>
+                    <div
+                      className={`${styles.itemTitle} ${styles.shimmer}`}
+                    ></div>
+                    <div
+                      className={`${styles.itemSubtitle} ${styles.shimmer}`}
+                    ></div>
+                  </div>
+                  <div className={`${styles.itemPrice} ${styles.shimmer}`}></div>
                 </div>
-                <div className={`${styles.itemPrice} ${styles.shimmer}`}></div>
               </div>
             ))}
           </div>
