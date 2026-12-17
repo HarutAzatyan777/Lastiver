@@ -5,7 +5,26 @@ import "@fontsource/dm-serif-display"; // Serif
 
 import { getRoutes } from "./routes";
 
+const IS_MAINTENANCE = true; // Set to false to re-enable the app
+
 export default function App() {
+  if (IS_MAINTENANCE) {
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          minHeight: "100vh",
+          fontFamily: "Inter, sans-serif",
+          fontSize: "1.25rem",
+        }}
+      >
+        Please contact support
+      </div>
+    );
+  }
+
   return (
     <AuthProvider>
       <Router>
