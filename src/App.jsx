@@ -5,7 +5,7 @@ import "@fontsource/dm-serif-display"; // Serif
 
 import { getRoutes } from "./routes";
 
-const IS_MAINTENANCE = true; // Set to false to re-enable the app
+const IS_MAINTENANCE = false; // Set to false to re-enable the app
 
 export default function App() {
   if (IS_MAINTENANCE) {
